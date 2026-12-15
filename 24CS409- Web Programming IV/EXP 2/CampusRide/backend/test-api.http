@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:5001
+@busId = {{createBus.response.body._id}}
+
+### Check API and MongoDB
+GET {{baseUrl}}/api/health
+
+### Create a bus
+# @name createBus
+POST {{baseUrl}}/api/buses
+Content-Type: application/json
+
+{
+  "busNumber": "TN 49 AB 1234",
+  "route": "Thanjavur to College",
+  "departureTime": "8:00 AM",
+  "status": "On Time",
+  "arrivalTime": "8:30 AM"
+}
+
+### Retrieve all buses
+GET {{baseUrl}}/api/buses
+
+### Retrieve the bus created above
+GET {{baseUrl}}/api/buses/{{busId}}
+
+### Update its route, status, and arrival time
+PUT {{baseUrl}}/api/buses/{{busId}}
+Content-Type: application/json
+
+{
+  "route": "Thanjavur Old Bus Stand to College",
+  "status": "Delayed",
+  "arrivalTime": "8:45 AM"
+}
+
+### Reject an invalid MongoDB ID (expected HTTP 400)
+GET {{baseUrl}}/api/buses/not-a-valid-id
+
+### Return not found for a valid but missing ID (expected HTTP 404)
+GET {{baseUrl}}/api/buses/ffffffffffffffffffffffff
+
+### Delete the created bus
+DELETE {{baseUrl}}/api/buses/{{busId}}
+
+### Return not found after deletion (expected HTTP 404)
+GET {{baseUrl}}/api/buses/{{busId}}
