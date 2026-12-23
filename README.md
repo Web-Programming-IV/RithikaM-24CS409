@@ -43,7 +43,8 @@ RithikaM-24CS409/
 ├── EXP 3 - React Frontend Development/
 ├── EXP 4 - JWT Authentication/
 ├── EXP 5 - Form Validation and Error Handling/
-├── 24CS409- Web Programming IV/        (Remaining course experiment templates EXP 6–10)
+├── EXP 6 - Connecting Frontend with Backend/
+├── 24CS409- Web Programming IV/        (Remaining course experiment templates EXP 7–10)
 ├── .gitignore
 └── README.md
 ```
@@ -106,3 +107,17 @@ Open `http://localhost:5173/` in your browser. Seeded accounts (`Password123!`):
 - PDF Document: [Experiment 05 - Form Validation and Error Handling.pdf](EXP%205%20-%20Form%20Validation%20and%20Error%20Handling/Experiment%2005%20-%20Form%20Validation%20and%20Error%20Handling.pdf)
 - README: [EXP 5 README](EXP%205%20-%20Form%20Validation%20and%20Error%20Handling/README.md)
 - Output Screenshots: [EXP 5 OUTPUT](EXP%205%20-%20Form%20Validation%20and%20Error%20Handling/OUTPUT/)
+
+### EXP 6 – Connecting Frontend with Backend (Full-Stack Application)
+- Folder: [EXP 6 - Connecting Frontend with Backend](EXP%206%20-%20Connecting%20Frontend%20with%20Backend/)
+- Word Document: [Experiment 06 - Connecting Frontend with Backend.docx](EXP%206%20-%20Connecting%20Frontend%20with%20Backend/Experiment%2006%20-%20Connecting%20Frontend%20with%20Backend.docx)
+- PDF Document: [Experiment 06 - Connecting Frontend with Backend.pdf](EXP%206%20-%20Connecting%20Frontend%20with%20Backend/Experiment%2006%20-%20Connecting%20Frontend%20with%20Backend.pdf)
+- README: [EXP 6 README](EXP%206%20-%20Connecting%20Frontend%20with%20Backend/README.md)
+- Output Screenshots: [EXP 6 OUTPUT](EXP%206%20-%20Connecting%20Frontend%20with%20Backend/OUTPUT/)
+
+### EXP 7 – Real-Time Web Application using WebSockets
+- Folder: [EXP 7 - Real-Time Web Application using WebSockets](EXP%207%20-%20Real-Time%20Web%20Application%20using%20WebSockets/)
+- Word Document: [Experiment 07 - Real-Time Web Application using WebSockets.docx](EXP%207%20-%20Real-Time%20Web%20Application using WebSockets/Experiment%2007%20-%20Real-Time%20Web%20Application%20using%20WebSockets.docx)
+- PDF Document: [Experiment 07 - Real-Time Web Application using WebSockets.pdf](EXP%207%20-%20Real-Time%20Web%20Application%20using%20WebSockets/Experiment%2007%20-%20Real-Time%20Web%20Application%20using%20WebSockets.pdf)
+- README: [EXP 7 README](EXP%207%20-%20Real-Time%20Web%20Application%20using%20WebSockets/README.md)
+- Output Screenshots: [EXP 7 OUTPUT](EXP%207%20-%20Real-Time%20Web%20Application%20using%20WebSockets/OUTPUT/)
